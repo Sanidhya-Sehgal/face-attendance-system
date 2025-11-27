@@ -1,0 +1,18 @@
+# Python
+backend/venv/
+backend/__pycache__/
+backend/*.db
+backend/*.sqlite3
+
+# Node
+frontend/node_modules/
+
+# Build files
+frontend/dist/
+
+# VS Code
+.vscode/
+
+# ML models
+backend/ml_models/
+backend/faces/
